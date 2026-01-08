@@ -1,0 +1,11 @@
+﻿# Ignore Visual Studio cache
+.vs/
+
+# Igonre Build folders
+bin/
+obj/
+
+# Ignore User-specific files
+*.user
+*.suo
+*.log
